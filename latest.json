@@ -1,19 +1,19 @@
 {
   "app": "TU Media Control",
-  "version": "2.2.17",
-  "date": "2027-01-01",
+  "version": "2.2.18",
+  "date": "2027-01-02",
   "full": {
-    "file": "TUMediaControl_v2.2.17.zip",
-    "url": "https://github.com/stynerer-web/tumedia-downloads/raw/files/TUMediaControl_v2.2.17.zip",
-    "size": 36383905,
-    "sha256": "40233a6a68c97a4d6919245bfbc889365998319661fc2f5352cfa5b33c6c4611"
+    "file": "TUMediaControl_v2.2.18.zip",
+    "url": "https://github.com/stynerer-web/tumedia-downloads/raw/files/TUMediaControl_v2.2.18.zip",
+    "size": 36386020,
+    "sha256": "827d60027dff3e6b406721e5d5309af7f7e59c4adae8946a56838c411491b921"
   },
   "update": {
-    "file": "TUMediaControl_v2.2.17_update.zip",
-    "url": "https://github.com/stynerer-web/tumedia-downloads/raw/files/TUMediaControl_v2.2.17_update.zip",
-    "size": 4246027,
-    "sha256": "0db9411cc1cc402991b7af74f291565c18ea6fd083235cc171c2d4b483f2b19a"
+    "file": "TUMediaControl_v2.2.18_update.zip",
+    "url": "https://github.com/stynerer-web/tumedia-downloads/raw/files/TUMediaControl_v2.2.18_update.zip",
+    "size": 4248142,
+    "sha256": "e1fbc5df4075e70777bf118b5f6e4644efceded146b0e47194c8dc38c77a3177"
   },
-  "exe_sha256": "0098fa2be722c1e827beb27f82b5af8b6e211099cdc7645073624ec0688d20be",
+  "exe_sha256": "1f1385d9ba46329856b666f932e2e0e35c159d5e05dbcd47edcb8b14637bbe68",
   "notes": []
 }
