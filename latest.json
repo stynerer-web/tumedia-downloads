@@ -4,15 +4,15 @@
   "date": "2027-01-01",
   "full": {
     "file": "TUMediaControl_v2.2.17.zip",
-    "url": "https://github.com/stynerer-web/tumedia-downloads/releases/download/v2.2.17/TUMediaControl_v2.2.17.zip",
+    "url": "https://github.com/stynerer-web/tumedia-downloads/raw/files/TUMediaControl_v2.2.17.zip",
     "size": 36383905,
-    "sha256": "a770d334cde30d8d09f8a9dc930c534c9b4b22897e77afbaae3753865f498647"
+    "sha256": "40233a6a68c97a4d6919245bfbc889365998319661fc2f5352cfa5b33c6c4611"
   },
   "update": {
     "file": "TUMediaControl_v2.2.17_update.zip",
-    "url": "https://github.com/stynerer-web/tumedia-downloads/releases/download/v2.2.17/TUMediaControl_v2.2.17_update.zip",
+    "url": "https://github.com/stynerer-web/tumedia-downloads/raw/files/TUMediaControl_v2.2.17_update.zip",
     "size": 4246027,
-    "sha256": "0d529c786e1be0ed5176ad707fe751121fc47b8cde244f22bb0c89d15d90ac65"
+    "sha256": "0db9411cc1cc402991b7af74f291565c18ea6fd083235cc171c2d4b483f2b19a"
   },
   "exe_sha256": "0098fa2be722c1e827beb27f82b5af8b6e211099cdc7645073624ec0688d20be",
   "notes": [
