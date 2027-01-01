@@ -166,6 +166,18 @@ footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--mute);fo
   </div>
 </div></section>
 
+<style>
+.old{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.old li{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line)}
+.old b{min-width:6em}.old span{color:var(--mute);font-size:14px}
+.old a{margin-left:auto;font-weight:700;min-height:32px;display:inline-flex;align-items:center}
+</style>
+<section class="band" id="older" hidden><div class="w">
+  <h2>이전 버전</h2>
+  <p class="note" style="margin-top:-8px">새 버전에서 문제가 생겼을 때만 받으세요. 최근 버전 몇 개만 보관합니다.</p>
+  <ul class="old" id="oldList"></ul>
+</div></section>
+
 <footer><div class="w">
   © TU Media. 포함된 부품: ONNX Runtime (MIT), Depth Anything V2 Small · MODNet (Apache-2.0) — 자세한 내용은 압축 파일 ai 폴더의 README.txt.
 </div></footer>
@@ -203,6 +215,13 @@ footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--mute);fo
     t.textContent = p.join('-');
     $('tel').append(t);
   }
+  fetch('versions.json', { cache: 'no-store' }).then(r => r.json()).then(list => {
+    const old = list.slice(1);                    // 맨 앞은 최신 (위쪽 다운로드 버튼)
+    if (!old.length) return;
+    $('oldList').innerHTML = old.map(v => `<li><b>v${esc(v.version)}</b><span>${esc(v.date)} · ${mb(v.size)}</span><a href="${esc(v.url)}">다운로드</a></li>`).join('');
+    $('older').hidden = false;
+  }).catch(() => {});
+
   $('copyBtn').addEventListener('click', () => {
     const t = $('sha').textContent;
     navigator.clipboard?.writeText(t).then(() => { $('copyBtn').textContent = '복사됨'; setTimeout(() => $('copyBtn').textContent = '복사', 1500); }).catch(() => {});
