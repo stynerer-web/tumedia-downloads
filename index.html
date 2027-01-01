@@ -162,7 +162,7 @@ footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--mute);fo
   <div>
     <h2>문의</h2>
     <p>구매 · 설치 · 인증 문의는 TU Media 로 연락해 주세요.</p>
-    <dl><dt>연락처</dt><dd>(준비 중)</dd></dl>
+    <dl><dt>전화</dt><dd id="tel"></dd></dl>
   </div>
 </div></section>
 
@@ -196,6 +196,13 @@ footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--mute);fo
   }).catch(() => { $('sha').textContent = '정보를 불러오지 못했습니다'; });
 
 
+  { // 전화번호는 화면에서 조립 (수집 프로그램에 덜 걸리게), 휴대폰에서 누르면 바로 걸림
+    const p = ['0507', '1320', '3454'];
+    const t = document.createElement('a');
+    t.href = 'tel:' + p.join('');
+    t.textContent = p.join('-');
+    $('tel').append(t);
+  }
   $('copyBtn').addEventListener('click', () => {
     const t = $('sha').textContent;
     navigator.clipboard?.writeText(t).then(() => { $('copyBtn').textContent = '복사됨'; setTimeout(() => $('copyBtn').textContent = '복사', 1500); }).catch(() => {});
