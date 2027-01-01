@@ -1,0 +1,23 @@
+{
+  "app": "TU Media Control",
+  "version": "2.2.17",
+  "date": "2027-01-01",
+  "full": {
+    "file": "TUMediaControl_v2.2.17.zip",
+    "url": "https://github.com/stynerer-web/tumedia-downloads/releases/download/v2.2.17/TUMediaControl_v2.2.17.zip",
+    "size": 36383905,
+    "sha256": "a770d334cde30d8d09f8a9dc930c534c9b4b22897e77afbaae3753865f498647"
+  },
+  "update": {
+    "file": "TUMediaControl_v2.2.17_update.zip",
+    "url": "https://github.com/stynerer-web/tumedia-downloads/releases/download/v2.2.17/TUMediaControl_v2.2.17_update.zip",
+    "size": 4246027,
+    "sha256": "0d529c786e1be0ed5176ad707fe751121fc47b8cde244f22bb0c89d15d90ac65"
+  },
+  "exe_sha256": "0098fa2be722c1e827beb27f82b5af8b6e211099cdc7645073624ec0688d20be",
+  "notes": [
+    "프로그램이 오류로 갑자기 죽으면 충돌 기록을 남긴 뒤 자동으로 다시 켜서 프로젝터 · LED 출력과 조작창 상태를 이어감",
+    "10분 안에 3번 넘게 죽으면 더 켜지 않음 (계속 죽고 켜지기를 반복하지 않게) — 충돌 기록에 '자동 다시 켜기' 결과를 적음",
+    "기록에 \"비정상 종료 뒤 자동으로 다시 시작\" 을 남김"
+  ]
+}

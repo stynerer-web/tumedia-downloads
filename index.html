@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TU Media Control 다운로드</title>
+<meta name="claude:search" content="TU Media Control 프로그램의 다운로드 페이지입니다. 최신 버전 압축본을 받고, 설치 방법과 변경 기록을 볼 수 있습니다. 민트색 바탕에 프로젝터 두 대가 벽에 영상을 겹쳐 비추는 그림이 있는 소프트웨어 배포 사이트입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef4f0,#0f1a16);--card:light-dark(#ffffff,#16241f);--ink:light-dark(#12211b,#e7f0eb);--mute:light-dark(#5b6b64,#9fb2a9);--line:light-dark(#d6e3dc,#27382f);--g:light-dark(#0a8f62,#3fd29b);--gd:light-dark(#087a53,#5fe0ae);--p:#7a2fd0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--g)}h1,h2,h3{line-height:1.15;margin:0}
+.w{max-width:1200px;margin:0 auto;padding:0 20px}
+code{overflow-wrap:anywhere;font-size:13px}
+button,.btn{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:14px;min-height:64px;flex-wrap:wrap}
+.logo{width:36px;height:36px;border-radius:9px;background:var(--p);display:grid;place-items:center;color:#fff;font-weight:800;font-size:22px}
+.brand{font-weight:800;font-size:18px;margin-right:auto}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}nav a:hover{color:var(--g)}
+</style>
+<header><div class="w">
+  <div class="logo" aria-hidden="true">T</div><div class="brand">TU Media Control</div>
+  <nav><a href="#download">다운로드</a><a href="#install">설치 방법</a><a href="#changes">변경 기록</a><a href="#help">문의</a></nav>
+</div></header>
+
+<style>
+.hero{padding:44px 0 36px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center}
+.hero h1{font-size:clamp(32px,5vw,50px);font-weight:800;letter-spacing:-.02em}
+.hero p.lead{font-size:18px;color:var(--mute);margin:14px 0 24px;max-width:34em}
+.dl{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.dl .row{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:baseline;margin-bottom:14px}
+.ver{font-size:26px;font-weight:800}.meta{color:var(--mute);font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:12px;background:var(--g);color:#fff;text-decoration:none;font-weight:700;font-size:18px;border:0}
+.btn:hover{background:var(--gd)}
+.sub{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:14px;color:var(--mute)}
+.sha{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:13px;color:var(--mute);flex-wrap:wrap}
+.copy{min-height:32px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:13px}
+.art svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .w{grid-template-columns:minmax(0,1fr)}.art{order:-1}}
+</style>
+<section class="hero" id="download"><div class="w">
+  <div>
+    <h1>프로젝터 · LED 송출을<br>PC 한 대로 운영</h1>
+    <p class="lead">엣지블렌딩, LED 화면, 예약 실행, 프로젝터 전원까지 한 프로그램에서. 설치는 압축을 풀고 실행하면 끝입니다.</p>
+    <div class="dl">
+      <div class="row"><span class="ver" id="ver">최신 버전</span><span class="meta" id="date"></span></div>
+      <a class="btn" id="dlBtn" href="#">다운로드 <span id="size"></span></a>
+      <div class="sub"><span>Windows 10 · 11 (64비트)</span><span>압축본 · 설치 필요 없음</span><a id="updLink" href="#">업데이트 묶음만 받기</a></div>
+      <div class="sha"><span>SHA-256</span><code id="sha">불러오는 중…</code><button class="copy" id="copyBtn" type="button">복사</button></div>
+    </div>
+  </div>
+  <div class="art" aria-label="프로젝터 두 대가 벽에 영상을 겹쳐 비추고, PC 한 대가 두 프로젝터를 제어하는 그림">
+    <svg viewBox="0 0 640 420" role="img">
+      <defs>
+        <linearGradient id="beamA" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff5c9" stop-opacity=".0"/><stop offset="1" stop-color="#fff5c9" stop-opacity=".55"/></linearGradient>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2b5a"/><stop offset="1" stop-color="#3b2a66"/></linearGradient>
+        <linearGradient id="blend" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      </defs>
+      <rect x="0" y="0" width="640" height="420" rx="18" fill="#12211b"/>
+      <!-- 벽면 영상 -->
+      <rect x="30" y="28" width="580" height="190" rx="6" fill="url(#sky)"/>
+      <g fill="#fff">
+        <circle cx="120" cy="70" r="1.6"/><circle cx="210" cy="52" r="1.2"/><circle cx="330" cy="62" r="1.5"/><circle cx="420" cy="48" r="1.1"/><circle cx="520" cy="74" r="1.7"/><circle cx="560" cy="50" r="1.2"/><circle cx="90" cy="110" r="1"/><circle cx="470" cy="100" r="1.1"/>
+      </g>
+      <g stroke-linecap="round" stroke-width="2.4" fill="none">
+        <g stroke="#ff9ac1"><path d="M200 96 l0 -26"/><path d="M200 96 l18 -18"/><path d="M200 96 l26 0"/><path d="M200 96 l18 18"/><path d="M200 96 l-18 18"/><path d="M200 96 l-26 0"/><path d="M200 96 l-18 -18"/></g>
+        <g stroke="#ffd36e"><path d="M430 88 l0 -30"/><path d="M430 88 l21 -21"/><path d="M430 88 l30 0"/><path d="M430 88 l21 21"/><path d="M430 88 l-21 21"/><path d="M430 88 l-30 0"/><path d="M430 88 l-21 -21"/></g>
+      </g>
+      <path d="M30 218 L30 176 L70 176 L70 150 L96 150 L96 184 L140 184 L140 132 L168 132 L168 172 L214 172 L214 120 L232 104 L250 120 L250 168 L300 168 L300 146 L340 146 L340 178 L380 178 L380 126 L410 126 L410 162 L452 162 L452 140 L490 140 L490 176 L540 176 L540 152 L580 152 L580 180 L610 180 L610 218 Z" fill="#0c1430"/>
+      <g fill="#ffd36e" opacity=".8"><rect x="146" y="142" width="4" height="4"/><rect x="156" y="152" width="4" height="4"/><rect x="220" y="132" width="4" height="4"/><rect x="236" y="146" width="4" height="4"/><rect x="386" y="136" width="4" height="4"/><rect x="396" y="150" width="4" height="4"/><rect x="460" y="150" width="4" height="4"/></g>
+      <!-- 빛줄기 -->
+      <path d="M150 350 L30 218 L370 218 L190 350 Z" fill="url(#beamA)"/>
+      <path d="M450 350 L270 218 L610 218 L490 350 Z" fill="url(#beamA)"/>
+      <!-- 겹치는 구간 (엣지블렌딩) -->
+      <rect x="270" y="28" width="100" height="190" fill="url(#blend)"/>
+      <path d="M270 28 v190 M370 28 v190" stroke="#3fd29b" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <rect x="276" y="226" width="88" height="22" rx="11" fill="#3fd29b"/>
+      <text x="320" y="241" text-anchor="middle" font-size="12" font-weight="700" fill="#0c1a14" font-family="Noto Sans KR,sans-serif">겹치는 구간</text>
+      <!-- 프로젝터 -->
+      <g>
+        <rect x="120" y="344" width="100" height="34" rx="8" fill="#e7f0eb"/><circle cx="170" cy="352" r="9" fill="#12211b"/><circle cx="170" cy="352" r="5" fill="#fff5c9"/>
+        <rect x="420" y="344" width="100" height="34" rx="8" fill="#e7f0eb"/><circle cx="470" cy="352" r="9" fill="#12211b"/><circle cx="470" cy="352" r="5" fill="#fff5c9"/>
+        <text x="170" y="398" text-anchor="middle" font-size="12" fill="#9fb2a9" font-family="Noto Sans KR,sans-serif">프로젝터 1</text>
+        <text x="470" y="398" text-anchor="middle" font-size="12" fill="#9fb2a9" font-family="Noto Sans KR,sans-serif">프로젝터 2</text>
+      </g>
+      <!-- 제어 PC -->
+      <path d="M220 366 C260 366 270 372 284 372 M356 372 C370 372 380 366 420 366" stroke="#3fd29b" stroke-width="2" fill="none" stroke-dasharray="3 4"/>
+      <rect x="284" y="330" width="72" height="50" rx="5" fill="#16241f" stroke="#3fd29b" stroke-width="1.5"/>
+      <rect x="290" y="336" width="14" height="14" rx="3" fill="#7a2fd0"/><text x="297" y="347" text-anchor="middle" font-size="10" font-weight="800" fill="#fff" font-family="Noto Sans KR,sans-serif">T</text>
+      <rect x="308" y="338" width="42" height="4" rx="2" fill="#3fd29b"/><rect x="308" y="346" width="30" height="4" rx="2" fill="#27382f"/>
+      <rect x="290" y="356" width="60" height="18" rx="3" fill="#0f1a16"/><rect x="293" y="359" width="24" height="12" rx="2" fill="#3b2a66"/><rect x="321" y="359" width="26" height="12" rx="2" fill="#1b2b5a"/>
+      <rect x="306" y="380" width="28" height="5" rx="2" fill="#27382f"/>
+    </svg>
+  </div>
+</div></section>
+
+<style>
+.band{padding:40px 0;border-top:1px solid var(--line)}
+.band h2{font-size:clamp(24px,3.4vw,32px);font-weight:800;margin-bottom:20px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.step b{display:block;font-size:17px;margin-bottom:6px}
+.step b::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--g);color:#fff;font-size:15px;margin-right:10px}
+.step p{margin:0;color:var(--mute);font-size:15px}
+.note{margin-top:16px;color:var(--mute);font-size:14px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="install"><div class="w">
+  <h2>설치는 압축 풀고 실행하면 끝</h2>
+  <div class="steps">
+    <div class="step"><b>압축 풀기</b><p>C:\TU Media 같은 일반 폴더에 풉니다. Program Files 안은 피해 주세요.</p></div>
+    <div class="step"><b>실행하기</b><p>TUMediaControl.exe 를 실행합니다. '윈도우의 PC 보호' 창이 뜨면 추가 정보 → 실행.</p></div>
+    <div class="step"><b>설치 도우미 따라가기</b><p>화면 · 프로젝터 · LED 연결을 순서대로 안내합니다.</p></div>
+    <div class="step"><b>업데이트</b><p>프로그램을 끄고 새 버전 압축을 같은 폴더에 풀어 덮어씁니다. 설정은 그대로 남습니다.</p></div>
+  </div>
+  <p class="note">지우려면 프로그램을 끄고 폴더를 통째로 지우면 됩니다. 문제가 생기면 설정 탭 → 정보 → [기록 내보내기] 로 만든 파일을 보내 주세요.</p>
+</div></section>
+
+<style>
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.f{padding:16px 0;border-top:2px solid var(--g)}
+.f b{display:block;font-size:17px;margin-bottom:4px}.f span{color:var(--mute);font-size:15px}
+@media(max-width:820px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.feat{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="w">
+  <h2>현장 운영에 필요한 것만 담았습니다</h2>
+  <div class="feat" id="feat"></div>
+</div></section>
+
+<style>
+.cl{display:grid;gap:10px}
+.cl details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.cl summary{cursor:pointer;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;min-height:28px}
+.cl summary b{font-size:16px}.cl summary span{color:var(--mute);font-size:15px}
+.cl ul{margin:10px 0 2px;padding-left:20px;color:var(--ink);font-size:15px}
+.cl li{margin:3px 0}
+</style>
+<section class="band" id="changes"><div class="w">
+  <h2>변경 기록</h2>
+  <div class="cl" id="cl"><p class="note">불러오는 중…</p></div>
+</div></section>
+
+<style>
+.req{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.req dl{margin:0;display:grid;grid-template-columns:8em minmax(0,1fr);gap:8px 12px;font-size:15px}
+.req dt{color:var(--mute)}.req dd{margin:0}
+@media(max-width:700px){.req{grid-template-columns:minmax(0,1fr)}}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+</style>
+<section class="band" id="help"><div class="w req">
+  <div>
+    <h2>사용 환경</h2>
+    <dl>
+      <dt>운영체제</dt><dd>Windows 10 · 11 (64비트)</dd>
+      <dt>그래픽</dt><dd>DirectX 11 지원 그래픽카드</dd>
+      <dt>추가 설치</dt><dd>필요 없음 (압축만 풀면 실행)</dd>
+      <dt>인증</dt><dd>설치 후 TU Media 에서 받은 인증 필요</dd>
+    </dl>
+  </div>
+  <div>
+    <h2>문의</h2>
+    <p>구매 · 설치 · 인증 문의는 TU Media 로 연락해 주세요.</p>
+    <dl><dt>연락처</dt><dd>(준비 중)</dd></dl>
+  </div>
+</div></section>
+
+<footer><div class="w">
+  © TU Media. 포함된 부품: ONNX Runtime (MIT), Depth Anything V2 Small · MODNet (Apache-2.0) — 자세한 내용은 압축 파일 ai 폴더의 README.txt.
+</div></footer>
+
+<script>
+{
+  const $ = i => document.getElementById(i);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const mb = n => (n / 1048576).toFixed(1) + 'MB';
+  const feats = [
+    ['엣지블렌딩', '프로젝터 여러 대를 겹쳐 하나의 큰 화면으로'],
+    ['LED 화면 출력', 'LED 칸 나누기 · 마스크 · 효과 겹치기'],
+    ['예약 실행', '켜고 끄는 시간, PC 깨우기까지 자동'],
+    ['프로젝터 전원', '랜(PJLink)으로 여러 대를 한 번에 켜고 끄기'],
+    ['신호등 점검', '연결 문제를 색으로 알려 주고 고치는 버튼까지'],
+    ['자동 복구', '멈추거나 꺼져도 다시 켜서 송출을 이어감'],
+  ];
+  $('feat').innerHTML = feats.map(([t, d]) => `<div class="f"><b>${esc(t)}</b><span>${esc(d)}</span></div>`).join('');
+
+  fetch('latest.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
+    $('ver').textContent = 'v' + d.version;
+    $('date').textContent = d.date + ' 공개';
+    $('size').textContent = '(' + mb(d.full.size) + ')';
+    $('dlBtn').href = d.full.url;
+    $('updLink').href = d.update.url;
+    $('updLink').textContent = '업데이트 묶음만 받기 (' + mb(d.update.size) + ')';
+    $('sha').textContent = d.full.sha256;
+  }).catch(() => { $('sha').textContent = '정보를 불러오지 못했습니다'; });
+
+  fetch('changelog.json', { cache: 'no-store' }).then(r => r.json()).then(list => {
+    $('cl').innerHTML = list.map((v, i) => `<details${i < 2 ? ' open' : ''}><summary><b>v${esc(v.version)}</b><span>${esc(v.title)}</span></summary><ul>${v.items.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>`).join('');
+  }).catch(() => { $('cl').innerHTML = '<p class="note">변경 기록을 불러오지 못했습니다</p>'; });
+
+  $('copyBtn').addEventListener('click', () => {
+    const t = $('sha').textContent;
+    navigator.clipboard?.writeText(t).then(() => { $('copyBtn').textContent = '복사됨'; setTimeout(() => $('copyBtn').textContent = '복사', 1500); }).catch(() => {});
+  });
+}
+</script>
+</body>
+</html>
